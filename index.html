@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SITTA-UT — Sistem Informasi Tracking & Transaksi Bahan Ajar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero {
+      text-align: center;
+      padding: 80px 20px 48px;
+      animation: fadeUp 0.5s ease;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: var(--accent-glow);
+      border: 1px solid rgba(59,130,246,0.3);
+      color: var(--accent2);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      color: #ffffff;        
+    }
+    .hero h1 span { color: #be61c8; }
+    .hero p {
+      font-size: 16px;
+      color: #e0e0ee;        
+      max-width: 520px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .hero-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .hero-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      text-decoration: none;
+      color: #111827;        
+      transition: all 0.25s;
+      text-align: left;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--accent-glow);
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+    .hero-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(59,130,246,0.2);
+    }
+    .hero-card:hover::before { opacity: 1; }
+    .card-icon {
+      width: 52px; height: 52px;
+      background: var(--accent-glow);
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+    .card-title { font-size: 18px; font-weight: 700; margin-bottom: 8px; color: #111827; }  /* selalu hitam di atas kartu putih */
+    .card-desc { font-size: 13px; color: #4b5563; line-height: 1.6; }                       /* selalu abu gelap di atas kartu putih */
+    .card-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent2);
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 16px;
+    }
+    .footer-note {
+      text-align: center;
+      color: var(--text3);
+      font-size: 12px;
+      padding: 40px 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      <div class="brand-logo">UT</div>
+      <span class="brand-text">SITTA<span>-UT</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="stok.html">Stok Bahan Ajar</a></li>
+      <li><a href="tracking.html">Tracking DO</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <div class="page-wrapper">
+    <div class="hero">
+      <h1>Sistem Informasi<br><span>Tracking & Transaksi</span><br>Bahan Ajar</h1>
+      <p>Platform digital untuk memantau stok, mengelola distribusi, dan melacak pengiriman bahan ajar secara real-time.</p>
+
+      <div class="hero-cards">
+        <a href="stok.html" class="hero-card">
+          <div class="card-icon">📦</div>
+          <div class="card-title">Stok Bahan Ajar</div>
+          <div class="card-desc">Pantau, filter, dan kelola stok bahan ajar seluruh UT-Daerah. Tersedia fitur filter cerdas dan notifikasi re-order otomatis.</div>
+          <div class="card-arrow">Buka Halaman →</div>
+        </a>
+        <a href="tracking.html" class="hero-card">
+          <div class="card-icon">🚚</div>
+          <div class="card-title">Tracking DO</div>
+          <div class="card-desc">Buat Delivery Order baru dan lacak status pengiriman secara lengkap. Nomor DO ter-generate otomatis setiap input.</div>
+          <div class="card-arrow">Buka Halaman →</div>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      SITTA-UT © 2026 — Tugas Praktik 2 | Vue.js Framework
+    </div>
+  </div>
+</body>
+</html>
